@@ -1,0 +1,12 @@
+{
+  "note": "示意示例，非正式案例结果。展示引言写作 skill 的输入输出形态。",
+  "case_id": "example-not-a-real-case",
+  "introduction_snippet": "## 1 Introduction\nGraph neural networks face a scalability challenge on large graphs [1]. This problem is important because real-world graphs contain millions of nodes.\n\n## 2 Related Work\nExisting methods can be grouped by their aggregation strategy. GCN aggregates neighbors uniformly [2], while GAT uses learned attention and outperforms GCN on Cora [3]. However, both methods have a limitation: they cannot scale to graphs beyond 10^5 nodes [2,3].\n\n## 3 Research Gap\nAlthough GCN and GAT improve node classification, neither supports large-scale graphs [2,3]. To the best of our knowledge, no method addresses this gap.\n\n## 4 Contributions\n- We propose a scalable graph method (Figure 3).\n- We show it outperforms GCN by 5% on large graphs (Table 2).",
+  "evidence": {
+    "evidence_ids": ["Figure 3", "Table 2"],
+    "contributions": [
+      {"contribution": "We propose a scalable graph method", "evidence": "Figure 3", "citation": "[4]"},
+      {"contribution": "We show it outperforms GCN by 5%", "evidence": "Table 2", "citation": "[4]"}
+    ]
+  }
+}

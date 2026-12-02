@@ -1,0 +1,31 @@
+{
+  "material_status": "ok | partial | blank",
+  "related_works": [
+    {
+      "ref_id": "[2]",
+      "work": "Work Name (Author, Year)",
+      "conclusion": "该工作解决什么问题、得出什么结论（一句）",
+      "conditions": "结论成立的适用条件；无法确定写 not_reported",
+      "limitation": "该方法/结论的局限；无法确定写 not_reported",
+      "source": {
+        "locator": "materials.md#L12",
+        "quote": "材料原文逐字引用（回溯依据）"
+      }
+    }
+  ],
+  "comparison_table": {
+    "dimensions": ["aggregation strategy", "scalability", "setting"],
+    "rows": [
+      { "work": "Work A [2]", "aggregation strategy": "…", "scalability": "…", "setting": "…" },
+      { "work": "Work B [3]", "aggregation strategy": "…", "scalability": "…", "setting": "…" },
+      { "work": "Ours [4]", "aggregation strategy": "…", "scalability": "…", "setting": "…" }
+    ]
+  },
+  "gap_basis": [
+    {
+      "gap": "现有工作的共同限制或未覆盖场景（一句）",
+      "from_refs": ["[2]", "[3]"],
+      "limitation": "支撑该 gap 的具体限制"
+    }
+  ]
+}

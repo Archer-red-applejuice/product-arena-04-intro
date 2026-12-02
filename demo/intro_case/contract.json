@@ -1,0 +1,6 @@
+{
+  "introduction": "## 1 Introduction\nGraph neural networks (GNNs) learn node representations by aggregating neighborhood features. Spectral methods such as GCN rely on the graph Laplacian, while spatial methods such as GAT use learned attention weights. However, existing methods struggle on very large graphs.",
+  "related_work": "## 2 Related Work\nGCN [1] generalizes convolution to graphs. GAT [2] introduces attention. GraphSAGE [3] samples neighborhoods.",
+  "research_gap": "## 3 Research Gap\nTo the best of our knowledge, none of the above methods jointly optimize attention and scalability.",
+  "contributions": "## 4 Contributions\nWe propose a scalable attention mechanism and validate it on three benchmarks."
+}

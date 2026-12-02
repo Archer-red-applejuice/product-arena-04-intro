@@ -1,0 +1,28 @@
+{
+  "fail": 0,
+  "warn": 0,
+  "findings": [
+    {
+      "level": "PASS",
+      "check": "related_work_traceability",
+      "msg": "相关工作 3 条，逐条回溯 3 条"
+    },
+    {
+      "level": "PASS",
+      "check": "comparison_table",
+      "msg": "分组比较表维度 3 / 行 3"
+    },
+    {
+      "level": "PASS",
+      "check": "gap_basis",
+      "msg": "gap 1 条，指向具体限制且可回溯 1 条"
+    }
+  ],
+  "material_status": "ok",
+  "n_related_works": 3,
+  "n_traceable": 3,
+  "n_dimensions": 3,
+  "n_gaps": 1,
+  "n_gaps_traceable": 1,
+  "pending_human": []
+}

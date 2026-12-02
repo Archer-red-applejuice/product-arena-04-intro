@@ -1,0 +1,7 @@
+{
+  "evidence_ids": ["Figure 3", "Table 2"],
+  "contributions": [
+    {"contribution": "We propose a scalable graph method with bounded memory", "evidence": "Figure 3", "citation": "[4]"},
+    {"contribution": "We show it outperforms GCN by 5% on large graphs", "evidence": "Table 2", "citation": "[4]"}
+  ]
+}

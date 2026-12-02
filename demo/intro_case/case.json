@@ -1,0 +1,12 @@
+{
+  "case_id": "demo-intro-001",
+  "output_contract": {
+    "introduction": "string",
+    "evidence_map": "string",
+    "verification_report": "string",
+    "sections": "object"
+  },
+  "requests_budget": 64,
+  "time_budget": 900,
+  "context_limit": 16384
+}

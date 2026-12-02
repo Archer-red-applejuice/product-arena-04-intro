@@ -1,0 +1,57 @@
+{
+  "case_id": "case-unknown",
+  "status": "ok | partial | blocked",
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contributions": 0,
+    "empty_phrases": 0,
+    "gap_derived": false,
+    "digest": {
+      "material_status": "ok",
+      "n_related_works": 0,
+      "n_traceable": 0,
+      "n_dimensions": 0,
+      "n_gaps": 0,
+      "fail": 0,
+      "warn": 0
+    }
+  },
+  "sections": {
+    "background": { "present": true, "heading": "1 Introduction" },
+    "related": { "present": true, "grouping": ["grouped"] },
+    "gap": { "present": true, "derived_from": ["[2,3]"] },
+    "contribution": { "present": true, "items": [] }
+  },
+  "contributions": [
+    { "contribution": "", "evidence": "Figure 3", "citation": "[4]" }
+  ],
+  "verification_counts": {
+    "sections_total": 4,
+    "sections_complete": 4,
+    "empty_phrases": 0,
+    "gap_derived": true,
+    "contributions": 2,
+    "fail": 0,
+    "warn": 0,
+    "digest_fail": 0,
+    "digest_warn": 0,
+    "n_related_works": 3,
+    "n_traceable": 3,
+    "n_dimensions": 3,
+    "n_gaps": 1,
+    "n_gaps_traceable": 1
+  },
+  "contract_check": { "contract_total": 4, "contract_covered": 4 },
+  "uncertainty": [],
+  "change_records": [],
+  "verification": [],
+  "digest_verification": [],
+  "pending_human": [],
+  "artifacts": {
+    "introduction": "introduction.md",
+    "digest": "digest.md",
+    "evidence_map": "evidence_map.md",
+    "verification_report": "verification_report.md"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "fail": 0,
+  "warn": 0,
+  "findings": [
+    {
+      "level": "PASS",
+      "check": "section_background",
+      "msg": "研究背景段落存在"
+    },
+    {
+      "level": "PASS",
+      "check": "section_related",
+      "msg": "相关工作段落存在"
+    },
+    {
+      "level": "PASS",
+      "check": "section_gap",
+      "msg": "研究空白段落存在"
+    },
+    {
+      "level": "PASS",
+      "check": "section_contribution",
+      "msg": "贡献段落存在"
+    },
+    {
+      "level": "PASS",
+      "check": "no_empty_phrases",
+      "msg": "空转铺垫模板句 0 处: []"
+    },
+    {
+      "level": "PASS",
+      "check": "related_grouping",
+      "msg": "相关工作分组/比较维度标记 1 处: ['grouped']"
+    },
+    {
+      "level": "PASS",
+      "check": "gap_derivation",
+      "msg": "研究空白由已引文献缺口推出"
+    },
+    {
+      "level": "PASS",
+      "check": "contribution_evidence",
+      "msg": "贡献条目 2 条，其中 2 条与图表/实验证据对应(全文图表 2 处)"
+    },
+    {
+      "level": "PASS",
+      "check": "claim_citation_binding",
+      "msg": "论断句 2 处，其中无引用/无作者判断/无图表证据标注 0 处: []"
+    },
+    {
+      "level": "PASS",
+      "check": "citation_traceability",
+      "msg": "相关工作+空白段引用编号 [2, 3]，悬空（digest 无对应条目）0 个: []"
+    }
+  ],
+  "sections": [
+    {
+      "key": "background",
+      "found": true
+    },
+    {
+      "key": "related",
+      "found": true
+    },
+    {
+      "key": "gap",
+      "found": true
+    },
+    {
+      "key": "contribution",
+      "found": true
+    }
+  ],
+  "empty_phrases": 0,
+  "gap_derived": true
+}
